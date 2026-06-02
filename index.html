@@ -79,6 +79,11 @@ nav {
   width: 100%;
 }
 
+.menv{
+  width: 100px;
+
+}
+
 .logo {
   font: 700 1.31rem var(--title-font);
   color: var(--title-color);
@@ -91,7 +96,7 @@ nav {
 }
 
 .grid {
-  display: grid;
+  display: flex;
   gap: 2rem;
 }
 .container {
@@ -110,7 +115,7 @@ nav {
 }
 
 .section {
-  padding: calc(5rem + var(--header-height)) 0;
+  padding: calc(3rem + var(--header-height)) 0;
 }
 .title {
   font: 700 var(--title-font-size) var(--title-font);
@@ -136,7 +141,7 @@ nav {
 .button:hover {
   background: var(--base-color-alt);
 }
-.divider-1,
+.divider-1,   
 .divider-2 {
   height: 1px;
   background: linear-gradient(270deg, hsla(var(--hue), 36%, 57%, 1), hsla(var(--hue), 65%, 88%, 0.34));
@@ -385,7 +390,7 @@ p {
       <div class="toggle icon-close"></div>
     </nav>
   </header>
-
+  <hr>
   <main>
     <!-- HOME -->
     <section class="section" id="home">
